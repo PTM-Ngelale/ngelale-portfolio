@@ -81,7 +81,7 @@ export const currentlyData = [
   {
     label: "Shipping",
     title: "Flipeet Pay",
-    body: "Flipeet's payments app on Google Play. I'm a software developer there: I build the app in React Native and ship each release with EAS Build.",
+    body: "Flipeet's payments app on Google Play. I work on the app in React Native and ship each release with EAS Build.",
   },
   {
     label: "Building",
