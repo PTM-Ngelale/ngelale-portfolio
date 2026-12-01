@@ -5,20 +5,20 @@ import { motion } from 'motion/react';
 
 const capabilityGroups = [
   {
-    heading: 'AI Agents',
-    items: ['Multi-agent architecture', 'Tool use & function calling', 'Memory & state management', 'LangGraph, MCP, A2A', 'Guardrails & grounding'],
+    heading: 'Mobile',
+    items: ['React Native + Expo', 'Redux, Zustand, React Query', 'React Navigation, Axios', 'EAS Build', 'App Store & Play Store releases'],
   },
   {
-    heading: 'Full-stack',
-    items: ['TypeScript — end to end', 'Next.js & Hono', 'React Native + Expo', 'Supabase', 'Claude Code'],
+    heading: 'Web',
+    items: ['React & Next.js', 'TypeScript & JavaScript', 'Tailwind CSS', 'Responsive, accessible layouts'],
   },
   {
-    heading: 'Platforms & Cloud',
-    items: ['Azure AI Foundry', 'Anthropic API', 'WhatsApp Business Platform', 'Google Sheets API'],
+    heading: 'Backend & data',
+    items: ['Supabase (Postgres, auth, RLS)', 'REST APIs', 'Scheduled jobs', 'Email with Resend', 'Flutterwave payments'],
   },
   {
-    heading: 'Domains',
-    items: ['Fintech — payments, USDC, FX', 'Financial document intelligence', 'African / Nigerian markets', 'Offline-first systems'],
+    heading: 'Ways of working',
+    items: ['GitHub pull requests & review', 'Vercel deploys', 'Remote teams', 'Owning features end to end'],
   },
 ];
 
@@ -78,8 +78,8 @@ const About = ({ isDarkMode }) => {
               transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut' }}
               className="absolute -bottom-5 -right-5 bg-white dark:bg-[#1a0035] border border-gray-100 dark:border-white/10 rounded-2xl px-5 py-3 shadow-xl"
             >
-              <p className="text-[11px] text-gray-400 dark:text-gray-500">Experience</p>
-              <p className="text-xl font-bold gradient-text leading-tight">4+ Years</p>
+              <p className="text-[11px] text-gray-400 dark:text-gray-500">Building since</p>
+              <p className="text-xl font-bold gradient-text leading-tight">2022</p>
             </motion.div>
           </div>
         </motion.div>
@@ -94,25 +94,26 @@ const About = ({ isDarkMode }) => {
           {/* Bio */}
           <div className="mb-8 space-y-4 text-gray-600 dark:text-gray-300 leading-relaxed">
             <p>
-              I'm a full-stack developer. The last year or so I've been going deep on{' '}
-              <span className="font-semibold text-gray-800 dark:text-white">AI agents</span> — not
-              chatbots, but things that actually do work: pull data, reconcile records, draft
-              documents.
+              I'm a frontend and mobile developer with nearly four years of professional
+              experience. I started out as a full-stack engineer at{' '}
+              <span className="font-semibold text-gray-800 dark:text-white">Expectoo Technologies</span>,
+              building web apps in React and Next.js and mobile apps in React Native.
             </p>
             <p>
-              My production background is in{' '}
-              <span className="font-semibold text-gray-800 dark:text-white">fintech</span>. I helped
-              build a WhatsApp USDC payments bot at Flipeet — the actual shipping parts: auth flows,
-              getting through Meta's approval process, picking a BSP. That showed up in how I build
-              now. I care more about what happens on a bad network than how clever the architecture
-              looks.
+              Today I build{' '}
+              <span className="font-semibold text-gray-800 dark:text-white">Flipeet Pay</span>, a
+              React Native payments app on Google Play. People use it to hold stablecoins, swap them
+              to naira and pay bills, so every screen has to be clear about what happens next. I
+              built the exchange rate and fee display that shows users exactly what they'll get
+              before they confirm.
             </p>
             <p>
-              Most of what I build is for{' '}
-              <span className="font-semibold text-gray-800 dark:text-white">Nigerian markets</span>{' '}
-              — fintech, SME tooling, and some side stuff around football. TypeScript across the
-              board, Claude Code day-to-day. The problems I like best are the ones where there's a
-              real gap and nobody's bothered to fill it properly yet.
+              I also run{' '}
+              <span className="font-semibold text-gray-800 dark:text-white">NanoTek</span>, a small
+              studio in Port Harcourt that builds websites for local businesses, from a restaurant
+              and a quad biking arena to a festival ticketing site. I like owning a feature from the
+              first screen to the release, and I care about the small details that make an app easy
+              to use.
             </p>
           </div>
 

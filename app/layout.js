@@ -12,8 +12,8 @@ const ovo = Ovo({
 
 
 export const metadata = {
-  title: "Precious Ngelale — AI Agent Developer",
-  description: "AI agent developer and full-stack engineer based in Nigeria. TypeScript, Next.js, React Native, Azure AI Foundry.",
+  title: "Precious Ngelale · Frontend and Mobile Developer",
+  description: "Frontend and mobile developer in Port Harcourt, Nigeria. React, React Native, Next.js and TypeScript. Builder of Flipeet Pay and live websites for local businesses.",
 };
 
 export default function RootLayout({ children }) {

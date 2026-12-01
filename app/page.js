@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import About    from '../components/About';
 import Contact  from '../components/Contact';
 import Currently from '../components/Currently';
+import Experience from '../components/Experience';
 import Footer   from '../components/Footer';
 import Header   from '../components/Header';
 import Navbar   from '../components/Navbar';
@@ -41,8 +42,9 @@ export default function Home() {
       <Header   isDarkMode={isDarkMode} />
       <Currently />
       <About    isDarkMode={isDarkMode} />
-      <Services isDarkMode={isDarkMode} />
+      <Experience />
       <Work     isDarkMode={isDarkMode} />
+      <Services isDarkMode={isDarkMode} />
       <Contact  isDarkMode={isDarkMode} />
       <Footer   isDarkMode={isDarkMode} />
     </>

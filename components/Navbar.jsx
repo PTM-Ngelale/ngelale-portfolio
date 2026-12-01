@@ -6,8 +6,9 @@ import { motion, useScroll, useSpring } from 'motion/react';
 const navLinks = [
   { href: '#top',     label: 'Home',     id: 'top' },
   { href: '#about',   label: 'About',    id: 'about' },
-  { href: '#services',label: 'Services', id: 'services' },
+  { href: '#experience', label: 'Experience', id: 'experience' },
   { href: '#work',    label: 'Work',     id: 'work' },
+  { href: '#services',label: 'Services', id: 'services' },
   { href: '#contact', label: 'Contact',  id: 'contact' },
 ];
 

@@ -80,109 +80,195 @@ export const assets = {
 export const currentlyData = [
   {
     label: "Shipping",
-    title: "An AI-staffed digital company",
-    body: "An AI product for Nigerian SMEs. More details when it ships.",
-  },
-  {
-    label: "Studying",
-    title: "Azure AI Engineer · AI-103",
-    body: "Targeting the Azure AI Apps & Agents cert, plus GitHub's Agentic AI Developer (GH-600).",
+    title: "Flipeet Pay",
+    body: "A React Native payments app on Google Play. I add features and ship each release with EAS Build.",
   },
   {
     label: "Building",
-    title: "BantaZone",
-    body: "A football app for African fans. Stay tuned...",
+    title: "NanoTek Commerce",
+    body: "A platform where several businesses run their own store and bookings, with staff roles and one login.",
+  },
+  {
+    label: "Studying",
+    title: "MBA · Miva Open University",
+    body: "Expected January 2028, alongside Microsoft's Azure AI Engineer certification.",
   },
 ];
 
-// -- Featured projects (§6) --
+// -- Experience (from the CV) --
+export const experienceData = [
+  {
+    role: "Mobile App Developer",
+    company: "Flipeet",
+    dates: "Sept 2025 – present",
+    place: "Remote, part-time",
+    points: [
+      "Build Flipeet Pay in React Native and Expo. People use it to hold stablecoins (USDC, USDT and cNGN), swap them to naira paid straight into their bank account, send money and pay bills.",
+      "Built the exchange rate and fee display, so users see exactly what they'll get before they confirm a swap.",
+      "Add features as the app grows and ship each release to Google Play with EAS Build.",
+      "Meet the team on video twice a week to plan work and review what's been built.",
+    ],
+  },
+  {
+    role: "Founder and Lead Developer",
+    company: "NanoTek Innovations Limited",
+    dates: "Oct 2026 – present",
+    place: "Port Harcourt",
+    points: [
+      "Built and launched websites for local businesses, including GRIT Quad Biking Arena, Czysty Cleaners, Charlie's Grill and The Courtyard Cafe.",
+      "Built Port City Experience, a ticketing site for a three-day festival that takes card payments through Flutterwave.",
+      "Now building a same-day delivery booking system for The Courtyard Cafe's estate residents, and NanoTek Commerce, a multi-business store and booking platform (Next.js, TypeScript, Supabase).",
+      "Every change goes through a GitHub pull request and a review before it's merged, then deploys to Vercel.",
+    ],
+  },
+  {
+    role: "Technical Consultant",
+    company: "Olare Learning Institute",
+    dates: "Apr 2025 – Sept 2026",
+    place: "Remote",
+    points: [
+      "Looked after everything technical for the institute.",
+      "Built and maintained its website in Next.js, including the course pages, applications and student login.",
+      "Kept its LearnWorlds learning platform up to date and helped students and customers sort out technical problems.",
+    ],
+  },
+  {
+    role: "Software Engineer (Full-stack)",
+    company: "Expectoo Technologies",
+    dates: "Nov 2022 – Dec 2024",
+    place: "Port Harcourt",
+    points: [
+      "Built web apps with React and Next.js, and mobile apps with React Native.",
+    ],
+  },
+];
+
+// -- Featured projects (§6): live work, real domains first --
 export const workData = [
   {
-    slug: "digital-company",
-    title: "Digital Company",
-    category: "AI tooling · In development",
-    role: "Architect & builder · solo",
-    status: "in-build",
-    summary:
-      "AI-powered document processing for Nigerian SMEs. Working on it. More details when it ships.",
-    stack: ["Azure AI", "TypeScript", "Supabase"],
-    bgImage: "/work-1.png",
-  },
-  {
-    slug: "finagent",
-    title: "FinAgent",
-    category: "AI assistant · full-stack",
-    role: "Full-stack · solo",
+    slug: "flipeet-pay",
+    title: "Flipeet Pay",
+    category: "Mobile app · Fintech",
     status: "live",
     summary:
-      "A financial assistant with a terminal-style UI — dense, data-forward, not chatty. Web and mobile share the same Hono backend and reasoning layer.",
-    stack: ["Hono", "Next.js", "Expo", "Function calling", "TypeScript"],
-    bgImage: "/work-2.png",
+      "Payments app for holding stablecoins, swapping to naira, sending money and paying bills.",
+    stack: ["React Native", "Expo", "Redux", "EAS Build"],
+    bgImage: "/work/flipeet.jpg",
+    url: "https://play.google.com/store/apps/details?id=com.flipeet.pay",
   },
   {
-    slug: "ratewatch",
-    title: "RateWatch",
-    category: "Tool-using agent · function calling",
-    role: "Full-stack · solo",
+    slug: "czysty",
+    title: "Czysty Cleaners",
+    category: "Client website",
     status: "live",
     summary:
-      "Tracks FX and crypto rates, stores history in Supabase, and answers questions about what's moved and why. Useful if you're watching the naira daily.",
-    stack: ["Function calling", "Supabase", "Real-time data", "TypeScript"],
-    bgImage: "/work-3.png",
+      "Website for a laundry and cleaning business, with monthly plans and quote requests on WhatsApp.",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Resend"],
+    bgImage: "/work/czysty.jpg",
+    url: "https://czystycleaners.com",
   },
   {
-    slug: "briefbot",
-    title: "BriefBot",
-    category: "Research agent · Azure AI Foundry",
-    role: "Full-stack · solo",
+    slug: "olare-learning",
+    title: "Olare Learning Institute",
+    category: "Client website",
     status: "live",
     summary:
-      "Give it a topic and it plans the research, searches Bing, and pulls together a sourced brief. Built on Azure AI Foundry's grounding tools.",
-    stack: ["Azure AI Foundry", "Grounding", "Multi-step", "TypeScript"],
-    bgImage: "/work-4.png",
+      "Website for a UK training institute that runs BCS-accredited courses, linked to its LearnWorlds platform.",
+    stack: ["Next.js"],
+    bgImage: "/work/olare.jpg",
+    url: "https://www.olarelearninginstitute.co.uk",
+  },
+  {
+    slug: "port-city-experience",
+    title: "Port City Experience",
+    category: "Ticketing site · Payments",
+    status: "live",
+    summary:
+      "Ticketing site for a three-day festival in Eleme, with card payments through Flutterwave.",
+    stack: ["Next.js", "Flutterwave"],
+    bgImage: "/work/portcity.jpg",
+    url: "https://portcityxp.com",
+  },
+  {
+    slug: "grit-quad",
+    title: "GRIT Quad Biking Arena",
+    category: "Client website",
+    status: "live",
+    summary:
+      "Website for Port Harcourt's quad biking arena, showing its rides, events, gallery and prices.",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    bgImage: "/work/grit.jpg",
+    url: "https://gritquad.com",
+  },
+  {
+    slug: "charlies-grill",
+    title: "Charlie's Grill",
+    category: "Client website",
+    status: "live",
+    summary:
+      "Restaurant site with a tabbed menu, a call button on phones and a map that loads when tapped.",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    bgImage: "/work/charlies.jpg",
+    url: "https://charlies-grill-ashy.vercel.app",
   },
 ];
 
 // -- More builds / secondary grid (§6) --
 export const moreBuildData = [
   {
+    slug: "courtyard-cafe",
+    title: "The Courtyard Cafe",
+    category: "Client · website",
+    status: "live",
+    summary:
+      "Website for a café and kitchen in Port Harcourt. A delivery booking flow for estate residents is in progress.",
+    stack: ["Next.js", "TypeScript", "Supabase"],
+    url: "https://courtyardcafeph.vercel.app",
+  },
+  {
+    slug: "nanotek-commerce",
+    title: "NanoTek Commerce",
+    category: "Platform",
+    status: "in-build",
+    summary:
+      "Several businesses run their own store and bookings, with staff roles and one login across businesses.",
+    stack: ["Next.js", "TypeScript", "Supabase"],
+  },
+  {
+    slug: "finagent",
+    title: "FinAgent",
+    category: "AI assistant",
+    status: "live",
+    summary:
+      "A financial assistant with a terminal-style UI. Web and mobile share the same Hono backend and reasoning layer.",
+    stack: ["Hono", "Next.js", "Expo", "TypeScript"],
+  },
+  {
+    slug: "ratewatch",
+    title: "RateWatch",
+    category: "AI agent",
+    status: "live",
+    summary:
+      "Tracks FX and crypto rates, stores history in Supabase, and answers questions about what's moved and why.",
+    stack: ["Function calling", "Supabase", "TypeScript"],
+  },
+  {
+    slug: "briefbot",
+    title: "BriefBot",
+    category: "Research agent",
+    status: "live",
+    summary:
+      "Give it a topic and it plans the research, searches Bing, and pulls together a sourced brief.",
+    stack: ["Azure AI Foundry", "TypeScript"],
+  },
+  {
     slug: "docagent",
     title: "DocAgent",
     category: "Document agent",
     status: "live",
     summary:
-      "Upload a PDF — statement, invoice, whatever — and ask it questions. Reads the document and answers from it.",
+      "Upload a PDF, such as a statement or invoice, and ask it questions. It answers from the document.",
     stack: ["Azure AI Foundry", "PDF", "RAG"],
-  },
-  {
-    slug: "grit-quad",
-    title: "GRIT Quad",
-    category: "Client · landing page",
-    status: "live",
-    summary:
-      "Landing page for Port Harcourt's #1 quad biking arena — quad bikes, archery, and gel blaster combat for all skill levels.",
-    stack: ["Next.js", "Tailwind CSS"],
-    url: "https://grit-quad.vercel.app/",
-  },
-  {
-    slug: "czysty",
-    title: "Czysty",
-    category: "Client · landing page",
-    status: "live",
-    summary:
-      "Landing page for a Lagos laundry and dry cleaning service. Same-day pickup and door-to-door delivery across the island.",
-    stack: ["Next.js", "Tailwind CSS"],
-    url: "https://czysty.vercel.app/",
-  },
-  {
-    slug: "olare-learning",
-    title: "Olare Learning",
-    category: "Client · landing page",
-    status: "live",
-    summary:
-      "Landing page for a UK accredited training provider. BCS-certified courses in business analysis and AI, delivered online.",
-    stack: ["Next.js", "Tailwind CSS"],
-    url: "https://olarelearninginstitute.co.uk/",
   },
   {
     slug: "oli-brochure",
@@ -191,24 +277,14 @@ export const moreBuildData = [
     status: "shipped",
     summary:
       "15-page editorial brochure for a UK IT training company. Designed in HTML, exported to print-ready PDF.",
-    stack: ["HTML→PDF", "Editorial", "Design"],
-  },
-  {
-    slug: "dbagent",
-    title: "DBAgent",
-    category: "Engineering agent",
-    status: "in-build",
-    summary:
-      "Handles MySQL engineering tasks — schema changes, queries, migrations. Works from a plan it builds first, then executes.",
-    stack: ["MySQL", "Tool use", "Agentic"],
+    stack: ["HTML to PDF", "Design"],
   },
   {
     slug: "bantazone",
     title: "BantaZone",
     category: "Mobile product",
     status: "in-build",
-    summary:
-      "A football app for African fans. In development — dropping around AFCON 2027.",
+    summary: "A football app for African fans, aiming for AFCON 2027.",
     stack: ["React Native", "Expo"],
   },
   {
@@ -216,7 +292,7 @@ export const moreBuildData = [
     title: "Retail POS",
     category: "Offline-first app",
     status: "in-build",
-    summary: "Offline-first POS for Nigerian retail. In development.",
+    summary: "Offline-first point of sale for Nigerian retail.",
     stack: ["React Native", "Expo"],
   },
 ];
@@ -224,31 +300,31 @@ export const moreBuildData = [
 // -- Capabilities / services (§7) --
 export const serviceData = [
   {
-    icon: assets.web_icon,
-    title: "AI Agents",
+    icon: assets.mobile_icon,
+    title: "Mobile apps",
     description:
-      "Designing systems where agents coordinate, call tools, and finish tasks without hand-holding — with enough guardrails that they're actually reliable in production.",
+      "React Native and Expo apps for iOS and Android, with Redux, Zustand or React Query for state, and releases through EAS Build.",
+    link: "",
+  },
+  {
+    icon: assets.web_icon,
+    title: "Websites and web apps",
+    description:
+      "Next.js, React, TypeScript and Tailwind CSS. Fast, responsive sites for real businesses, live on their own domains.",
     link: "",
   },
   {
     icon: assets.code_icon,
-    title: "Full-stack",
+    title: "Backend and payments",
     description:
-      "Next.js and Hono on the web side, React Native + Expo for mobile. TypeScript everywhere. Supabase for most data and auth needs.",
-    link: "",
-  },
-  {
-    icon: assets.mobile_icon,
-    title: "Platforms & Cloud",
-    description:
-      "Azure AI Foundry for agent work, Anthropic API for Claude integrations, and WhatsApp Business Platform — including the BSP bits most tutorials skip over.",
+      "Supabase for data and auth, REST APIs, scheduled jobs and email with Resend. Card payments with Flutterwave.",
     link: "",
   },
   {
     icon: assets.ui_icon,
-    title: "Domains",
+    title: "AI side projects",
     description:
-      "Payments and FX, financial document processing, Nigerian market products. I've built for contexts where the internet is patchy and most users are on mobile.",
+      "Tool-using agents on Azure AI Foundry and the Anthropic API, like FinAgent and RateWatch.",
     link: "",
   },
 ];
@@ -259,19 +335,19 @@ export const infoList = [
     icon: assets.code_icon,
     iconDark: assets.code_icon_dark,
     title: "Stack",
-    description: "TypeScript · Next.js · Hono · React Native · Expo",
+    description: "React · React Native · Next.js · TypeScript · Expo",
   },
   {
     icon: assets.edu_icon,
     iconDark: assets.edu_icon_dark,
-    title: "Cloud",
-    description: "Azure AI Foundry · Anthropic API · Supabase",
+    title: "Education",
+    description: "BSc Computer Science, Caleb University · MBA in progress, Miva",
   },
   {
     icon: assets.project_icon,
     iconDark: assets.project_icon_dark,
     title: "Availability",
-    description: "Open to remote roles · Based in Nigeria",
+    description: "Open to remote roles · Based in Port Harcourt, Nigeria",
   },
 ];
 

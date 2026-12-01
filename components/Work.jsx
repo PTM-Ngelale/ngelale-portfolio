@@ -44,7 +44,7 @@ const Work = ({ isDarkMode }) => {
         transition={{ delay: 0.5, duration: 0.5 }}
         className="text-center max-w-2xl mx-auto mt-5 mb-14 text-gray-500 dark:text-gray-400"
       >
-        Things I've actually built and shipped, or am building now.
+        Live apps and websites people use today. Each card opens the real thing.
       </motion.p>
 
       {/* ── Featured project grid ── */}
@@ -52,13 +52,17 @@ const Work = ({ isDarkMode }) => {
         {workData.map((project, i) => {
           const s = statusStyles[project.status] ?? statusStyles.live;
           return (
-            <motion.div
+            <motion.a
               key={project.slug}
+              href={project.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Open ${project.title}`}
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.15 + i * 0.12, duration: 0.6 }}
-              className="group relative aspect-[4/3] rounded-2xl overflow-hidden cursor-pointer bg-gray-200 dark:bg-gray-800"
-              style={{ backgroundImage: `url(${project.bgImage})`, backgroundSize: 'cover', backgroundPosition: 'center' }}
+              className="group relative block aspect-[4/3] rounded-2xl overflow-hidden cursor-pointer bg-gray-200 dark:bg-gray-800"
+              style={{ backgroundImage: `url(${project.bgImage})`, backgroundSize: 'cover', backgroundPosition: 'top center' }}
             >
               {/* Overlay gradient */}
               <div
@@ -109,7 +113,7 @@ const Work = ({ isDarkMode }) => {
                   </motion.div>
                 </div>
               </div>
-            </motion.div>
+            </motion.a>
           );
         })}
       </div>
@@ -128,7 +132,7 @@ const Work = ({ isDarkMode }) => {
           More builds
         </p>
         <h3 className="text-2xl font-bold font-Ovo dark:text-white">
-          Everything else
+          Side projects and work in progress
         </h3>
       </motion.div>
 

@@ -38,8 +38,8 @@ const Services = ({ isDarkMode }) => {
         transition={{ delay: 0.5, duration: 0.5 }}
         className="text-center max-w-2xl mx-auto mt-5 mb-14 text-gray-500 dark:text-gray-400"
       >
-        AI agents, mobile apps, fintech tooling. Most of it runs in Nigeria, on phones,
-        sometimes with bad internet.
+        Mobile apps, websites and the backend behind them. Most of it runs in Nigeria,
+        on phones, sometimes with patchy internet.
       </motion.p>
 
       {/* ── Service cards ── */}

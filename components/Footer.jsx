@@ -4,8 +4,8 @@ import React from 'react';
 import { motion } from 'motion/react';
 
 const socialLinks = [
-  { label: 'GitHub',   href: 'https://github.com/PreciousExpectoo' },
-  { label: 'LinkedIn', href: '#' },
+  { label: 'GitHub',   href: 'https://github.com/PTM-Ngelale' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/precious-ngelale-143824236/' },
   { label: 'Twitter',  href: '#' },
 ];
 
@@ -43,7 +43,7 @@ const Footer = ({ isDarkMode }) => {
           transition={{ delay: 0.2 }}
           className="text-sm text-gray-400 dark:text-gray-500 mb-5"
         >
-          AI Agent Developer · Full-stack Engineer · Nigeria
+          Frontend and Mobile Developer · Port Harcourt, Nigeria
         </motion.p>
 
         <motion.a

@@ -5,10 +5,10 @@ import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 
 const roles = [
-  "AI agents",
-  "fintech tools",
-  "full-stack apps",
-  "agent systems",
+  "mobile apps",
+  "payments apps",
+  "web apps",
+  "client websites",
 ];
 
 const Header = ({ isDarkMode }) => {
@@ -26,7 +26,7 @@ const Header = ({ isDarkMode }) => {
 
   /* ── Counter animation ────────────────────────────── */
   useEffect(() => {
-    const targets = { years: 4, projects: 5, clients: 10 };
+    const targets = { years: 3, projects: 7, clients: 6 };
     const duration = 1800;
     const start = performance.now();
     const tick = (now) => {
@@ -114,7 +114,7 @@ const Header = ({ isDarkMode }) => {
         >
           <Image src={assets.hand_icon} alt="" className="w-5" />
           <span className="text-sm font-medium text-gray-700 dark:text-gray-200">
-            Full-stack · AI agents · Fintech
+            Frontend · React Native · Next.js
           </span>
         </motion.div>
 
@@ -162,8 +162,8 @@ const Header = ({ isDarkMode }) => {
           transition={{ delay: 0.85, duration: 0.6 }}
           className="max-w-xl text-gray-500 dark:text-gray-400 text-base leading-relaxed"
         >
-          TypeScript developer from Nigeria. I build AI agents and the
-          full-stack apps they run in — mostly for fintech and Nigerian SMEs.
+          Frontend and mobile developer in Port Harcourt. I build Flipeet Pay,
+          a React Native payments app, and live websites for local businesses.
         </motion.p>
 
         {/* Location / availability badges */}
@@ -174,9 +174,9 @@ const Header = ({ isDarkMode }) => {
           className="flex flex-wrap items-center justify-center gap-2"
         >
           {[
-            '📍 Nigeria',
+            '📍 Port Harcourt, Nigeria',
             '◇ Open to remote roles',
-            '⚡ Agent dev + full-stack',
+            '⚡ React · React Native · Next.js',
           ].map((badge) => (
             <span
               key={badge}
@@ -209,12 +209,14 @@ const Header = ({ isDarkMode }) => {
           </motion.a>
 
           <motion.a
-            href="#contact"
+            href="/Precious_Ngelale_CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.97 }}
             className="px-8 py-3.5 rounded-full font-medium flex items-center gap-2 border-2 border-gray-300 dark:border-white/20 text-gray-700 dark:text-white hover:border-accent dark:hover:border-accent hover:text-accent dark:hover:text-accent transition-all duration-300"
           >
-            Get in touch
+            Download CV
             <Image src={assets.download_icon} alt="" className="w-4" />
           </motion.a>
         </motion.div>
@@ -228,8 +230,8 @@ const Header = ({ isDarkMode }) => {
         >
           {[
             { value: `${stats.years}+`, label: "Years Experience" },
-            { value: `${stats.projects}+`, label: "Projects Built" },
-            { value: `${stats.clients}+`, label: "Happy Clients" },
+            { value: `${stats.projects}`, label: "Live Projects" },
+            { value: `${stats.clients}`, label: "Client Websites" },
           ].map(({ value, label }) => (
             <div key={label} className="text-center">
               <div className="text-2xl font-bold gradient-text">{value}</div>

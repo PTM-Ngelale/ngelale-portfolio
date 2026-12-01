@@ -75,8 +75,8 @@ const Contact = ({ isDarkMode }) => {
           <div>
             <h3 className="text-2xl font-bold dark:text-white mb-3">Let's talk.</h3>
             <p className="text-gray-500 dark:text-gray-400 leading-relaxed text-sm">
-              If you're building something that needs AI agents or full-stack dev — or just want
-              to see if I'm a fit — the form works, or email me directly.
+              Hiring for a React, React Native or Next.js role, or need an app or website built?
+              The form works, or email me directly.
             </p>
           </div>
 
@@ -92,7 +92,7 @@ const Contact = ({ isDarkMode }) => {
               {
                 icon: isDarkMode ? assets.mail_icon_dark : assets.mail_icon,
                 label: 'Location',
-                value: 'Nigeria',
+                value: 'Port Harcourt, Nigeria',
                 href: null,
               },
             ].map(({ icon, label, value, href }) => (
@@ -122,8 +122,8 @@ const Contact = ({ isDarkMode }) => {
             <p className="text-xs text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-3">Find me on</p>
             <div className="flex gap-2.5 flex-wrap">
               {[
-                { label: 'GitHub',   href: 'https://github.com/PreciousExpectoo' },
-                { label: 'LinkedIn', href: '#' },
+                { label: 'GitHub',   href: 'https://github.com/PTM-Ngelale' },
+                { label: 'LinkedIn', href: 'https://www.linkedin.com/in/precious-ngelale-143824236/' },
                 { label: 'Twitter',  href: '#' },
               ].map(({ label, href }) => (
                 <motion.a
