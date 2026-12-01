@@ -162,7 +162,7 @@ const Header = ({ isDarkMode }) => {
           transition={{ delay: 0.85, duration: 0.6 }}
           className="max-w-xl text-gray-500 dark:text-gray-400 text-base leading-relaxed"
         >
-          Frontend and mobile developer in Port Harcourt. I'm the mobile developer
+          Frontend and mobile developer in Port Harcourt. I'm a software developer
           on Flipeet Pay, and I build live websites for local businesses.
         </motion.p>
 

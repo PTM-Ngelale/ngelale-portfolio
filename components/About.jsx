@@ -100,7 +100,7 @@ const About = ({ isDarkMode }) => {
               building web apps in React and Next.js and mobile apps in React Native.
             </p>
             <p>
-              Today I'm the mobile developer on{' '}
+              Today I'm a software developer on{' '}
               <span className="font-semibold text-gray-800 dark:text-white">Flipeet Pay</span>,
               Flipeet's React Native payments app on Google Play. People use it to hold stablecoins, swap them
               to naira and pay bills, so every screen has to be clear about what happens next. I
