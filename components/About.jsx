@@ -109,8 +109,8 @@ const About = ({ isDarkMode }) => {
             </p>
             <p>
               I also run{' '}
-              <span className="font-semibold text-gray-800 dark:text-white">NanoTek</span>, a small
-              studio in Port Harcourt that builds websites for local businesses, from a restaurant
+              <span className="font-semibold text-gray-800 dark:text-white">NanoTek Innovations</span>,
+              my company in Port Harcourt, which builds websites for local businesses, from a restaurant
               and a quad biking arena to a festival ticketing site. I like owning a feature from the
               first screen to the release, and I care about the small details that make an app easy
               to use.
