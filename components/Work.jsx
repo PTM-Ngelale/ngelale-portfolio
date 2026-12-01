@@ -5,7 +5,7 @@ import { motion } from 'motion/react';
 
 const statusStyles = {
   live:     { bg: 'rgba(16,185,129,0.12)', text: '#10b981', label: 'Live' },
-  'in-build': { bg: 'rgba(236,21,82,0.1)',  text: '#ec1552', label: 'In build' },
+  'in-build': { bg: 'rgba(236,21,82,0.1)',  text: '#ec1552', label: 'In progress' },
   shipped:  { bg: 'rgba(124,58,237,0.1)', text: '#7c3aed', label: 'Shipped' },
 };
 

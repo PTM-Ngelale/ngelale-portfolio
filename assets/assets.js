@@ -98,18 +98,6 @@ export const currentlyData = [
 // -- Experience (from the CV) --
 export const experienceData = [
   {
-    role: "Mobile App Developer",
-    company: "Flipeet",
-    dates: "Sept 2025 – present",
-    place: "Remote, part-time",
-    points: [
-      "Build Flipeet Pay in React Native and Expo. People use it to hold stablecoins (USDC, USDT and cNGN), swap them to naira paid straight into their bank account, send money and pay bills.",
-      "Built the exchange rate and fee display, so users see exactly what they'll get before they confirm a swap.",
-      "Add features as the app grows and ship each release to Google Play with EAS Build.",
-      "Meet the team on video twice a week to plan work and review what's been built.",
-    ],
-  },
-  {
     role: "Founder and Lead Developer",
     company: "NanoTek Innovations Limited",
     dates: "Oct 2026 – present",
@@ -119,6 +107,18 @@ export const experienceData = [
       "Built Port City Experience, a ticketing site for a three-day festival that takes card payments through Flutterwave.",
       "Now building a same-day delivery booking system for The Courtyard Cafe's estate residents, and NanoTek Commerce, a multi-business store and booking platform (Next.js, TypeScript, Supabase).",
       "Every change goes through a GitHub pull request and a review before it's merged, then deploys to Vercel.",
+    ],
+  },
+  {
+    role: "Mobile App Developer",
+    company: "Flipeet",
+    dates: "Sept 2025 – present",
+    place: "Remote, part-time",
+    points: [
+      "Build Flipeet Pay in React Native and Expo. People use it to hold stablecoins (USDC, USDT and cNGN), swap them to naira paid straight into their bank account, send money and pay bills.",
+      "Built the exchange rate and fee display, so users see exactly what they'll get before they confirm a swap.",
+      "Add features as the app grows and ship each release to Google Play with EAS Build.",
+      "Meet the team on video twice a week to plan work and review what's been built.",
     ],
   },
   {
@@ -238,7 +238,7 @@ export const moreBuildData = [
     slug: "finagent",
     title: "FinAgent",
     category: "AI assistant",
-    status: "live",
+    status: "in-build",
     summary:
       "A financial assistant with a terminal-style UI. Web and mobile share the same Hono backend and reasoning layer.",
     stack: ["Hono", "Next.js", "Expo", "TypeScript"],
@@ -247,7 +247,7 @@ export const moreBuildData = [
     slug: "ratewatch",
     title: "RateWatch",
     category: "AI agent",
-    status: "live",
+    status: "in-build",
     summary:
       "Tracks FX and crypto rates, stores history in Supabase, and answers questions about what's moved and why.",
     stack: ["Function calling", "Supabase", "TypeScript"],
@@ -256,7 +256,7 @@ export const moreBuildData = [
     slug: "briefbot",
     title: "BriefBot",
     category: "Research agent",
-    status: "live",
+    status: "in-build",
     summary:
       "Give it a topic and it plans the research, searches Bing, and pulls together a sourced brief.",
     stack: ["Azure AI Foundry", "TypeScript"],
@@ -265,7 +265,7 @@ export const moreBuildData = [
     slug: "docagent",
     title: "DocAgent",
     category: "Document agent",
-    status: "live",
+    status: "in-build",
     summary:
       "Upload a PDF, such as a statement or invoice, and ask it questions. It answers from the document.",
     stack: ["Azure AI Foundry", "PDF", "RAG"],
@@ -324,7 +324,7 @@ export const serviceData = [
     icon: assets.ui_icon,
     title: "AI side projects",
     description:
-      "Tool-using agents on Azure AI Foundry and the Anthropic API, like FinAgent and RateWatch.",
+      "Tool-using agents on Azure AI Foundry and the Anthropic API, like FinAgent and RateWatch. Still in progress.",
     link: "",
   },
 ];

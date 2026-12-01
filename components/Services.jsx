@@ -51,7 +51,7 @@ const Services = ({ isDarkMode }) => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 + i * 0.1, duration: 0.5 }}
             whileHover={{ y: -8 }}
-            className="group relative overflow-hidden border border-gray-200 dark:border-white/10 rounded-2xl p-7 cursor-pointer bg-white/50 dark:bg-white/4 backdrop-blur-sm hover:shadow-xl hover:border-accent/30 dark:hover:border-accent/30 transition-all duration-500"
+            className="group relative overflow-hidden border border-gray-200 dark:border-white/10 rounded-2xl p-7 bg-white/50 dark:bg-white/4 backdrop-blur-sm hover:shadow-xl hover:border-accent/30 dark:hover:border-accent/30 transition-all duration-500"
           >
             {/* Hover gradient bg */}
             <div
@@ -68,13 +68,7 @@ const Services = ({ isDarkMode }) => {
             </div>
 
             <h3 className="text-base font-semibold mb-2.5 text-gray-800 dark:text-white">{title}</h3>
-            <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed mb-6">{description}</p>
-
-            {/* "Explore" link — slides up on hover */}
-            <div className="flex items-center gap-1.5 text-sm font-medium opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300 gradient-text">
-              Explore
-              <Image src={assets.right_arrow} alt="" className="w-3.5" />
-            </div>
+            <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">{description}</p>
 
             {/* Corner accent */}
             <div
