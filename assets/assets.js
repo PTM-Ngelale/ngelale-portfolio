@@ -81,7 +81,7 @@ export const currentlyData = [
   {
     label: "Shipping",
     title: "Flipeet Pay",
-    body: "A React Native payments app on Google Play. I add features and ship each release with EAS Build.",
+    body: "Flipeet's payments app on Google Play. I'm the mobile developer: I build the app in React Native and ship each release with EAS Build.",
   },
   {
     label: "Building",
@@ -115,7 +115,7 @@ export const experienceData = [
     dates: "Sept 2025 – present",
     place: "Remote, part-time",
     points: [
-      "Build Flipeet Pay in React Native and Expo. People use it to hold stablecoins (USDC, USDT and cNGN), swap them to naira paid straight into their bank account, send money and pay bills.",
+      "Hired to build the Flipeet Pay mobile app in React Native and Expo. People use it to hold stablecoins (USDC, USDT and cNGN), swap them to naira paid straight into their bank account, send money and pay bills.",
       "Built the exchange rate and fee display, so users see exactly what they'll get before they confirm a swap.",
       "Add features as the app grows and ship each release to Google Play with EAS Build.",
       "Meet the team on video twice a week to plan work and review what's been built.",
@@ -148,7 +148,7 @@ export const workData = [
   {
     slug: "flipeet-pay",
     title: "Flipeet Pay",
-    category: "Mobile app · Fintech",
+    category: "Mobile app · Built for Flipeet",
     status: "live",
     summary:
       "Payments app for holding stablecoins, swapping to naira, sending money and paying bills.",

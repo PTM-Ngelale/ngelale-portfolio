@@ -162,8 +162,8 @@ const Header = ({ isDarkMode }) => {
           transition={{ delay: 0.85, duration: 0.6 }}
           className="max-w-xl text-gray-500 dark:text-gray-400 text-base leading-relaxed"
         >
-          Frontend and mobile developer in Port Harcourt. I build Flipeet Pay,
-          a React Native payments app, and live websites for local businesses.
+          Frontend and mobile developer in Port Harcourt. I'm the mobile developer
+          on Flipeet Pay, and I build live websites for local businesses.
         </motion.p>
 
         {/* Location / availability badges */}
