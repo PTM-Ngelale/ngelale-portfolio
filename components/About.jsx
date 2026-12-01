@@ -14,7 +14,7 @@ const capabilityGroups = [
   },
   {
     heading: 'Backend & data',
-    items: ['Supabase (Postgres, auth, RLS)', 'REST APIs', 'Scheduled jobs', 'Email with Resend', 'Flutterwave payments'],
+    items: ['Supabase (Postgres, auth, RLS)', 'SQL with Prisma', 'REST APIs', 'Scheduled jobs', 'Email with Resend', 'Flutterwave payments'],
   },
   {
     heading: 'Ways of working',
