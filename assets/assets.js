@@ -115,7 +115,7 @@ export const experienceData = [
     dates: "Sept 2025 – present",
     place: "Remote, part-time",
     points: [
-      "Hired to build the Flipeet Pay mobile app in React Native and Expo. People use it to hold stablecoins (USDC, USDT and cNGN), swap them to naira paid straight into their bank account, send money and pay bills.",
+      "Hired to build the Flipeet Pay mobile app in React Native, Expo and TypeScript. People use it to hold stablecoins (USDC, USDT and cNGN), swap them to naira paid straight into their bank account, send money and pay bills.",
       "Built the exchange rate and fee display, so users see exactly what they'll get before they confirm a swap.",
       "Add features as the app grows and ship each release to Google Play with EAS Build.",
       "Meet the team on video twice a week to plan work and review what's been built.",
@@ -152,7 +152,7 @@ export const workData = [
     status: "live",
     summary:
       "Payments app for holding stablecoins, swapping to naira, sending money and paying bills.",
-    stack: ["React Native", "Expo", "Redux", "EAS Build"],
+    stack: ["React Native", "TypeScript", "Expo", "Redux", "EAS Build"],
     bgImage: "/work/flipeet.jpg",
     url: "https://play.google.com/store/apps/details?id=com.flipeet.pay",
   },
